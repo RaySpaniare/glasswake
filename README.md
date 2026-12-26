@@ -1,5 +1,9 @@
 # Glasswake
 
+[![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![Leaderboard rank](https://make.fun/badge/best-open-world-game-20261224-0000/RaySpaniare/glasswake/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard)
+[![Reward](https://make.fun/badge/best-open-world-game-20261224-0000/RaySpaniare/glasswake/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+
 Cross a wind-carved island to recover three prisms. Return them to Needle Beacon
 to reopen the channel after dusk. Walk the marked paths, or launch from ridges
 and use the green updrafts to cross valleys. Visit the sites in any order.
