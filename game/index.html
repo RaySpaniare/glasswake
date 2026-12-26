@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b33">
+<title>Glasswake | The Long Tide</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="world.js"></script>
+<script defer src="render.js"></script>
+<script defer src="play.js"></script>
+</head>
+<body>
+<main aria-label="Glasswake" id="shell">
+<canvas id="view" aria-label="Third-person view of the Glasswake islands"></canvas>
+<canvas id="effects" aria-hidden="true"></canvas>
+<div class="shade" aria-hidden="true"></div>
+<header class="mast">
+  <div class="brand"><i class="sigil"></i><div><strong>GLASSWAKE</strong><small>THE LONG TIDE</small></div></div>
+  <div class="region"><span id="weather">DAWN</span><b id="region">Ternhead Camp</b></div>
+  <div class="quick"><button id="mapButton" type="button" aria-expanded="false" aria-controls="atlas">Atlas <kbd>M</kbd></button><button id="helpButton" type="button" aria-expanded="false" aria-controls="help">Controls <kbd>?</kbd></button></div>
+</header>
+<div id="compass" aria-hidden="true"><span id="heading">N</span><div id="bearing"></div></div>
+<aside class="mission" aria-label="Current mission">
+  <span class="eyebrow">LIGHT THE LONG TIDE</span>
+  <h1 id="objective">Recover the three prisms</h1>
+  <p id="brief">Find the old signal sites, then bring their light to Needle Beacon.</p>
+  <div class="prisms" aria-label="Collected prisms"><i></i><i></i><i></i><span id="count">0 / 3</span></div>
+</aside>
+<aside class="radar" aria-label="Minimap">
+  <canvas id="mini" width="280" height="220" aria-hidden="true"></canvas>
+  <div><span>CHART</span><b id="time">06:00</b></div>
+</aside>
+<div id="tip" role="status"></div>
+<div id="notice" role="status"></div>
+<footer class="bottom">
+  <div class="movement"><span><kbd>WASD</kbd> Move</span><span><kbd>Drag</kbd> Look</span><span><kbd>Space</kbd> Jump</span><span><kbd>Shift</kbd> Run / Glide</span><span><kbd>E</kbd> Read / Use</span></div>
+  <div class="wind"><span id="mode">ON FOOT</span><div><i id="meter"></i></div></div>
+</footer>
+<section id="atlas" class="overlay" aria-label="Exploration atlas" hidden>
+  <div class="folio">
+    <div class="folio-head"><div><span class="eyebrow">SURVEY CHART</span><h2>The Long Tide</h2></div><button id="closeAtlas" type="button">Close <kbd>M</kbd></button></div>
+    <div class="atlas-grid">
+      <canvas id="chart" width="820" height="610" aria-label="Map of the islands, routes and signal sites"></canvas>
+      <div id="legend" aria-label="Signal sites"></div>
+    </div>
+  </div>
+</section>
+<section id="help" class="overlay" aria-label="Controls" hidden>
+  <div class="manual folio">
+    <div class="folio-head"><h2>Field controls</h2><button id="closeHelp" type="button">Close <kbd>Esc</kbd></button></div>
+    <dl><dt>W A S D / arrows</dt><dd>Walk and turn with arrow keys</dd>
+        <dt>Mouse drag / Q R</dt><dd>Look around with the mouse. Q and R also turn the camera.</dd>
+        <dt>Space / Shift</dt><dd>Jump, then hold Shift in the air to glide. Hold Shift on land to run.</dd>
+        <dt>E</dt><dd>Read a waystone, collect a prism or relight the beacon when nearby.</dd>
+        <dt>M / T / Backspace</dt><dd>Open the atlas, rest until the next light phase or return to the last safe site.</dd></dl>
+  </div>
+</section>
+<div id="error" role="alert" hidden></div>
+</main>
+</body>
+</html>
